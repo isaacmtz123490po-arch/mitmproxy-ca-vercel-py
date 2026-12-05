@@ -1,0 +1,2 @@
+cryptography>=43
+pyOpenSSL>=24.3
